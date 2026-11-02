@@ -1,1 +1,2 @@
-Welcome to the Ultra-Hardcore-Wiki wiki!
+Welcome to the Ultra-Hardcore wiki!
+Test
